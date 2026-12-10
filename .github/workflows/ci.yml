@@ -33,7 +33,7 @@ jobs:
       - uses: golangci/golangci-lint-action@v9.3.0
         with:
           # renovate: datasource=github-releases depName=golangci/golangci-lint
-          version: v2.15.0
+          version: v2.16.0
 
   generate:
     name: generated code up to date
